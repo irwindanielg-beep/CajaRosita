@@ -51,6 +51,7 @@ public class Ejercicio01 implements ActionListener {
 
 	/**
 	 * Initialize the contents of the frame..
+	 * Holamundo
 	 */
 	private void initialize() {
 		frmMochilaByDaniel = new JFrame();

@@ -113,7 +113,7 @@ public class Clase_02 implements ActionListener {
 			importeDescuento = 0;
 		}
 		importePagar = importeCompra - importeDescuento;
-		
+		//Fin
 	//SALIDA
 	
 		textArea.setText("SALIDA DE RESULTADOS \n\n");
