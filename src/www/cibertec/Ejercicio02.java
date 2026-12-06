@@ -47,7 +47,7 @@ public class Ejercicio02 {
 	}
 
 	/**
-	 * Initialize the contents of the frame.
+	 * Initialize the contents of the frame..
 	 */
 	private void initialize() {
 		frmLibreraByDaniel = new JFrame();
